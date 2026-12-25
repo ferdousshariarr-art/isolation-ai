@@ -1,0 +1,7 @@
+agent_A,agent_B,A_wins,B_wins,A_B_ratio
+mobility,aggressive,48,52,0.92
+mobility,center,43,57,0.75
+mobility,territory,36,64,0.56
+aggressive,center,51,49,1.04
+aggressive,territory,36,64,0.56
+center,territory,29,71,0.41
